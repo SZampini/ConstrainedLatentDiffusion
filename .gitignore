@@ -1,0 +1,14 @@
+__pycache__/
+
+dataset/copyright/*
+dataset/metamaterial/*
+dataset/porosity/*
+
+train/*/
+
+copyright/pca/*
+copyright/scorer/*
+
+wandb
+
+output
